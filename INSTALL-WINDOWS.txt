@@ -1,0 +1,13 @@
+BarrWave - install on Windows
+================================
+
+1. Copy the whole "BarrWave.vst3" folder into:
+       C:\Program Files\Common Files\VST3
+
+2. Open FL Studio.
+   Options > Manage plugins > click "Find plugins" (Start scan).
+
+3. BarrWave now appears in the plugin database under Generators.
+   Add it to the Channel Rack like any other instrument.
+
+BarrWave.exe is a standalone version you can play without FL Studio.
