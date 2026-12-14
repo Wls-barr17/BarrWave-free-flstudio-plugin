@@ -49,7 +49,9 @@ Drum presets that start with **Loop** play a beat while you hold one key.
 
 ## Download
 
-**[Download BarrWave for Windows](https://github.com/Wls-barr17/vtx-free-flstudio-plugin/releases/latest)** (`BarrWave-Windows.zip`). It contains the VST3 plugin and `BarrWave.exe`, which plays without a DAW.
+**[Download BarrWave for Windows](https://github.com/Wls-barr17/BarrWave-free-flstudio-plugin/releases/latest)** (`BarrWave-Windows.zip`). It contains the VST3 plugin and `BarrWave.exe`, which plays without a DAW.
+
+**[Download BarrWave for Linux (beta)](https://github.com/Wls-barr17/BarrWave-free-flstudio-plugin/releases/latest)** (`BarrWave-Linux.zip`). It works in native Linux DAWs and has had little testing. See `INSTALL-LINUX.txt` in the download.
 
 Windows may warn you about an unknown publisher when you open `BarrWave.exe`, because the file isn't signed.
 

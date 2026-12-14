@@ -1,0 +1,17 @@
+BarrWave - install on Linux (beta)
+==================================
+
+Needs a 64-bit Linux about as new as Ubuntu 22.04 or newer.
+
+1. Copy the whole "BarrWave.vst3" folder into ~/.vst3:
+       mkdir -p ~/.vst3 && cp -r BarrWave.vst3 ~/.vst3/
+
+2. Scan for new plugins in your DAW (Bitwig, REAPER, Ardour...).
+
+To play BarrWave without a DAW:
+       chmod +x BarrWave && ./BarrWave
+
+If it doesn't load, install fontconfig, freetype and ALSA from your
+distribution's packages.
+
+Using FL Studio through Wine? Download the Windows version instead.
